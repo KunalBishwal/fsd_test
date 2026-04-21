@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root {
+  --ivory: #FFFBF0;
+  --ivory-dark: #F5EFEB;
+  --donkey-brown: #8A735E;
+  --donkey-brown-light: #A38C75;
+  --donkey-brown-dark: #6C5745;
+  
+  --bg-color: var(--ivory);
+  --text-main: var(--donkey-brown-dark);
+  --border: var(--donkey-brown);
+  --panel-bg: var(--ivory-dark);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Using Notebox if available, falling back to a clean story-script font */
+  font-family: 'Notebox', 'Courier Prime', Courier, monospace;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+  /* Shuttle subtle color */
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0.25rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* Storyboard Panel Style */
+.story-panel {
+  background: var(--panel-bg);
+  border: 3px solid var(--border);
+  padding: 1.5rem;
+  box-shadow: 6px 6px 0px var(--border); /* Flat sketch shadow */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.story-panel:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0px var(--border);
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Scroll Reveal Classes */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(10px);
+  will-change: opacity, transform;
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Fallback: showing content is better than blank if JS fails */
+.reveal-on-scroll.visible, .reveal-on-scroll.observed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ivory);
+  border-left: 2px solid var(--border);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--donkey-brown);
+  border: 2px solid var(--ivory);
+}

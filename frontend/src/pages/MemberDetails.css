@@ -1,0 +1,117 @@
+.member-details-story {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem 0;
+}
+
+.navigation-panel {
+  padding: 1rem;
+}
+
+.back-btn-story {
+  background: transparent;
+  padding: 0;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.back-btn-story:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.profile-story-panel {
+  display: flex;
+  gap: 3rem;
+  padding: 3rem;
+}
+
+.profile-sketch-box {
+  flex-shrink: 0;
+  width: 250px;
+  height: 350px;
+  border: 3px solid var(--border);
+  padding: 0.5rem;
+  background: var(--ivory);
+  box-shadow: 6px 6px 0px var(--border);
+}
+
+.profile-sketch {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(0.3) contrast(1.1);
+}
+
+.profile-script {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.script-header {
+  border-bottom: 3px solid var(--donkey-brown-dark);
+  padding-bottom: 1rem;
+}
+
+.script-name {
+  font-size: 3rem;
+  margin: 0;
+  border: none;
+  padding: 0;
+  line-height: 1.1;
+}
+
+.script-role {
+  font-size: 1.5rem;
+  color: var(--donkey-brown-dark);
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+
+.script-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.script-section h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px dashed var(--donkey-brown-light);
+  display: block;
+}
+
+.script-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.script-list li {
+  font-size: 1.1rem;
+}
+
+.typewriter-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.error-story {
+  text-align: center;
+  padding: 5rem;
+}
+
+@media (max-width: 768px) {
+  .profile-story-panel {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}

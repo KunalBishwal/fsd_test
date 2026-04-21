@@ -1,0 +1,71 @@
+.story-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--panel-bg);
+  border-bottom: 3px solid var(--border);
+  padding: 1rem 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-box {
+  display: inline-block;
+  border: 2px solid var(--text-main);
+  padding: 0.25rem 0.5rem;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--text-main);
+  background-color: var(--ivory);
+  box-shadow: 3px 3px 0px var(--border);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.logo-box:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px var(--border);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: var(--text-main);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: var(--donkey-brown-light);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.add-btn-story {
+  background-color: var(--ivory);
+  color: var(--text-main);
+  border: 2px solid var(--text-main);
+  padding: 0.4rem 1rem;
+  font-weight: 700;
+  box-shadow: 3px 3px 0px var(--text-main);
+  transition: all 0.2s ease;
+}
+
+.add-btn-story:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px var(--text-main);
+}
+
+@media (max-width: 640px) {
+  .nav-links {
+    gap: 1rem;
+  }
+}
